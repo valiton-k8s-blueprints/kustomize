@@ -20,7 +20,7 @@ spec:
             allowPrivilegeEscalation: true
           image: registry.k8s.io/sig-storage/nfsplugin:v4.13.6
           args:
-            - "--nodeid=\$(NODE_ID)"
+            - "--nodeid=$(NODE_ID)"
             - "--endpoint=unix://csi/csi.sock"
           env:
             - name: NODE_ID
